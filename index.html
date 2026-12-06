@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1020"><meta name="description" content="Deutsch A1 Academy — تعلّم الألمانية واستعد لامتحان Goethe وtelc A1">
+  <title>Deutsch A1 Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-view="home"><span class="brand-mark">D<span>.</span></span><span><b>Deutsch A1</b><small>ACADEMY</small></span></a>
+      <div class="side-label">مساحة التعلم</div>
+      <nav class="nav-list">
+        <button class="nav-link active" data-view="home"><span>⌂</span> الرئيسية</button>
+        <button class="nav-link" data-view="course"><span>▤</span> المنهج والدروس</button>
+        <button class="nav-link" data-view="vocabulary"><span>▦</span> المفردات والبطاقات</button>
+        <button class="nav-link" data-view="grammar"><span>文</span> القواعد</button>
+        <button class="nav-link" data-view="practice"><span>✎</span> مركز التدريب</button>
+        <button class="nav-link" data-view="exam"><span>◷</span> محاكاة الامتحان</button>
+        <button class="nav-link" data-view="listening"><span>♫</span> معمل الاستماع</button>
+      </nav>
+      <div class="side-label side-label-spaced">حسابك</div>
+      <nav class="nav-list">
+        <button class="nav-link" data-view="progress"><span>↗</span> تقدمي وإنجازاتي</button>
+        <button class="nav-link" data-view="settings"><span>⚙</span> الإعدادات</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="mini-flag">🇩🇪</div><div><b>خطوة كل يوم</b><small>Deutsch macht Spaß!</small></div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn" aria-label="فتح القائمة">☰</button>
+        <div class="breadcrumb">مساحة التعلم <span>/</span> <b id="pageName">الرئيسية</b></div>
+        <div class="top-actions"><span class="level-chip">A1 · Beginner</span><button class="icon-btn" id="themeBtn" title="تغيير المظهر">◐</button><div class="avatar">A1</div></div>
+      </header>
+      <section class="content" id="appContent" aria-live="polite"></section>
+      <footer class="footer"><span>Deutsch A1 Academy</span><span>تعلم بثقة، خطوة بخطوة <b>✦</b></span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>

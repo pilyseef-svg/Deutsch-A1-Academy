@@ -1,0 +1,33 @@
+window.ACADEMY_DATA = {
+ lessons:[
+ {id:1,unit:"Erste Schritte",title:"Begrüßungen und Vorstellungen",ar:"التحيات والتعارف",time:"15 min",level:"أساسي",desc:"ابدأ التحية وعرّف بنفسك واسأل عن الاسم.",words:["Hallo","Guten Morgen","Guten Tag","Guten Abend","Tschüss","Auf Wiedersehen","Ich heiße…","Wie heißt du?"],grammar:"الأفعال heißen و sein في المضارع، والتحية الرسمية وغير الرسمية.",example:"Hallo! Ich heiße Omar. Wie heißt du?"},
+ {id:2,unit:"Erste Schritte",title:"Das Alphabet und Zahlen",ar:"الحروف والأرقام",time:"20 min",level:"أساسي",desc:"تعرّف على الحروف الألمانية وتهجئة الاسم والأرقام.",words:["A","Ä","Ö","Ü","ß","null","eins","zehn"],grammar:"نطق الحروف والأرقام من 0 إلى 20.",example:"Wie schreibt man deinen Namen? O-M-A-R."},
+ {id:3,unit:"Menschen",title:"Personen und Familie",ar:"الأشخاص والعائلة",time:"18 min",level:"أساسي",desc:"تحدث عن العائلة والأشخاص والعلاقات.",words:["die Familie","die Mutter","der Vater","der Bruder","die Schwester","das Kind"],grammar:"أدوات التعريف der, die, das والضمائر الشخصية.",example:"Das ist meine Mutter. Sie heißt Sara."},
+ {id:4,unit:"Alltag",title:"Berufe und Länder",ar:"المهن والبلدان",time:"20 min",level:"متوسط",desc:"اسأل عن المهنة والبلد واللغة.",words:["der Student","die Lehrerin","Ägypten","Deutschland","Arabisch","Deutsch"],grammar:"أسئلة Woher? و Was? وتصريف sein و sprechen.",example:"Woher kommst du? Ich komme aus Ägypten."},
+ {id:5,unit:"Alltag",title:"Essen und Trinken",ar:"الطعام والشراب",time:"18 min",level:"متوسط",desc:"اطلب الطعام والشراب وتحدث عن تفضيلاتك.",words:["das Wasser","der Kaffee","der Tee","das Brot","der Apfel","möchten"],grammar:"الفعل möchten وأداة النكرة ein/eine.",example:"Ich möchte einen Tee, bitte."},
+ {id:6,unit:"Unterwegs",title:"Uhrzeit und Termine",ar:"الوقت والمواعيد",time:"22 min",level:"متوسط",desc:"اسأل عن الساعة وحدد موعدًا بسيطًا.",words:["Wie spät ist es?","um acht Uhr","heute","morgen","der Termin","am Montag"],grammar:"السؤال عن الوقت وحروف الجر الزمنية am و um.",example:"Der Kurs beginnt um neun Uhr."},
+ {id:7,unit:"Zu Hause",title:"Wohnen und Möbel",ar:"السكن والأثاث",time:"20 min",level:"متوسط",desc:"صف منزلك وغرفتك والأثاث.",words:["die Wohnung","das Zimmer","die Küche","der Tisch","der Stuhl","groß","klein"],grammar:"صفات بسيطة واستخدام es gibt.",example:"In meiner Wohnung gibt es zwei Zimmer."},
+ {id:8,unit:"Alltag",title:"Tagesablauf",ar:"الروتين اليومي",time:"25 min",level:"متقدم",desc:"صف يومك والأنشطة المعتادة.",words:["aufstehen","frühstücken","arbeiten","lernen","schlafen","jeden Tag"],grammar:"الأفعال القابلة للانفصال وترتيب الجملة.",example:"Ich stehe um sieben Uhr auf."},
+ {id:9,unit:"Unterwegs",title:"Einkaufen",ar:"التسوق",time:"20 min",level:"متوسط",desc:"اسأل عن الأسعار والكميات في المتجر.",words:["Wie viel kostet…?","billig","teuer","der Euro","kaufen","bezahlen"],grammar:"الأرقام والأسعار وأدوات السؤال.",example:"Wie viel kostet das Brot?"},
+ {id:10,unit:"Prüfung",title:"Wiederholung und Prüfung",ar:"مراجعة واستعداد للامتحان",time:"30 min",level:"مراجعة",desc:"راجع موضوعات A1 وتدرّب على مهام مشابهة للامتحان.",words:["Lesen","Hören","Schreiben","Sprechen"],grammar:"مراجعة السؤال والنفي وتصريف الأفعال وبناء الجملة.",example:"Können Sie das bitte wiederholen?"}
+ ],
+ words:[
+ ["Hallo","مرحبًا","Hallo, Anna!"],["Guten Morgen","صباح الخير","Guten Morgen, Herr Müller."],["Danke","شكرًا","Danke für deine Hilfe."],["Bitte","من فضلك / العفو","Ein Wasser, bitte."],["die Familie","العائلة","Meine Familie ist groß."],["die Mutter","الأم","Meine Mutter kommt aus Kairo."],["der Vater","الأب","Mein Vater arbeitet."],["das Wasser","الماء","Ich trinke Wasser."],["das Brot","الخبز","Das Brot ist frisch."],["der Apfel","التفاحة","Der Apfel ist rot."],["lernen","يتعلم / يذاكر","Ich lerne Deutsch."],["sprechen","يتحدث","Ich spreche Arabisch."],["wohnen","يسكن","Ich wohne in Gizeh."],["heute","اليوم","Heute habe ich Deutschkurs."],["morgen","غدًا","Morgen bin ich frei."],["der Bahnhof","محطة القطار","Wo ist der Bahnhof?"],["die Straße","الشارع","Die Straße ist lang."],["das Zimmer","الغرفة","Mein Zimmer ist klein."]
+ ],
+ grammar:[
+ ["Personalpronomen","ich, du, er, sie, es, wir, ihr, sie/Sie","ضمائر الفاعل"],["sein","ich bin · du bist · er/sie ist · wir sind","يكون"],["haben","ich habe · du hast · er/sie hat · wir haben","يمتلك"],["Regelmäßige Verben","ich lerne · du lernst · er lernt · wir lernen","تصريف الفعل المنتظم"],["Artikel","der Mann · die Frau · das Kind","أدوات التعريف"],["Negation","nicht (Ich komme nicht.) · kein (Ich habe kein Auto.)","النفي"],["W-Fragen","wer, was, wo, woher, wann, wie","أدوات السؤال"],["Satzbau","Ich lerne heute Deutsch. (Verb auf Position 2)","الفعل غالبًا في المركز الثاني"],["Akkusativ","Ich habe einen Bruder. / Ich trinke einen Tee.","المفعول به المباشر"],["Modalverb können","Ich kann Deutsch sprechen.","الفعل المساعد können"]
+ ],
+ quiz:[
+ {q:"Wie ___ du?",ar:"أكمل السؤال: ما اسمك؟",opts:["heiße","heißt","heißen"],a:1,why:"مع الضمير du نستخدم heißt: Wie heißt du?"},
+ {q:"Ich ___ aus Ägypten.",ar:"أكمل: أنا من مصر.",opts:["komme","kommst","kommt"],a:0,why:"مع ich يكون تصريف kommen هو komme."},
+ {q:"___ Morgen!",ar:"اختر التحية المناسبة للصباح.",opts:["Gute","Guten","Gut"],a:1,why:"التعبير الصحيح هو Guten Morgen."},
+ {q:"Das ist ___ Mutter.",ar:"هذه أمي.",opts:["mein","meine","meinen"],a:1,why:"Mutter مؤنث، لذلك نستخدم meine."},
+ {q:"Ich ___ Deutsch.",ar:"أنا أتعلم الألمانية.",opts:["lernst","lernen","lerne"],a:2,why:"مع ich نضيف -e: ich lerne."},
+ {q:"Wie ___ ist das?",ar:"كم سعر هذا؟",opts:["viel","viele","mehr"],a:0,why:"السؤال عن السعر: Wie viel ist das? أو Wie viel kostet das?"},
+ {q:"Er ___ Student.",ar:"هو طالب.",opts:["bin","bist","ist"],a:2,why:"مع er نستخدم ist من الفعل sein."},
+ {q:"Ich habe ___ Bruder.",ar:"لدي أخ واحد.",opts:["eine","einen","ein"],a:1,why:"Bruder مذكر وفي Akkusativ تصبح أداة النكرة einen."},
+ {q:"___ du Deutsch?",ar:"هل تتحدث الألمانية؟",opts:["Sprichst","Spreche","Sprechen"],a:0,why:"مع du: sprichst du? الفعل sprechen غير منتظم."},
+ {q:"Heute ___ ich Kaffee.",ar:"اليوم أشرب القهوة.",opts:["trinke","trinkst","trinkt"],a:0,why:"مع ich يكون التصريف trinke."}
+ ],
+ listening:[{text:"Guten Tag! Ich heiße Lisa. Ich komme aus Berlin und wohne jetzt in München. Ich bin 19 Jahre alt.",question:"Woher kommt Lisa?",options:["Aus München","Aus Berlin","Aus Hamburg"],answer:1,translation:"مرحبًا! اسمي ليزا. أنا من برلين وأسكن الآن في ميونخ. عمري 19 عامًا."},{text:"Hallo Tom! Der Deutschkurs beginnt morgen um neun Uhr. Bitte bring dein Buch mit.",question:"Wann beginnt der Deutschkurs?",options:["Heute um neun","Morgen um neun","Morgen um zehn"],answer:1,translation:"مرحبًا توم! تبدأ دورة الألمانية غدًا الساعة التاسعة. أحضر كتابك من فضلك."}]
+};

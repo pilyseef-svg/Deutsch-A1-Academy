@@ -43,6 +43,11 @@ const reading=[
 {t:'Ich heiße David. Ich bin 22 Jahre alt und wohne in Hamburg. Meine Schwester wohnt in Bonn.',q:'Wo wohnt Davids Schwester?',o:['Hamburg','Bonn','Berlin'],a:1,e:'أخته تسكن في Bonn.'}
 ];
 function renderSet(id,data,kind){document.getElementById(id).innerHTML=data.map((x,i)=>'<div class="q" data-kind="'+kind+'" data-i="'+i+'"><h3>'+(i+1)+'. '+(kind==='r'?x.t:x.q)+'</h3>'+(kind==='r'?'<p class="muted small">اقرأ النص ثم أجب:</p><h4 dir="ltr">'+x.q+'</h4>':'')+'<div class="opts">'+x.o.map((o,j)=>'<button class="opt" data-answer="'+j+'">'+String.fromCharCode(65+j)+'. '+o+'</button>').join('')+'</div><div class="fb"></div></div>').join('');}
+// تبويبات المهارات: إظهار القسم المختار وإخفاء الباقي
+ document.querySelectorAll('.tab').forEach(tab=>tab.addEventListener('click',()=>{
+   document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t===tab));
+   document.querySelectorAll('.panel').forEach(panel=>panel.classList.toggle('active',panel.id===tab.dataset.tab));
+ }));
 renderSet('readingQs',reading,'r');
 function wire(id,data,resultId){document.querySelectorAll('#'+id+' .q').forEach(q=>q.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(q.dataset.done)return;q.dataset.done='1';let x=data[+q.dataset.i],a=+b.dataset.answer;q.querySelectorAll('.opt').forEach((o,j)=>{o.disabled=true;if(j===x.a)o.classList.add('good');else if(j===a)o.classList.add('bad')});q.querySelector('.fb').textContent=(a===x.a?'✓ صحيح. ':'✗ الإجابة الصحيحة: '+x.o[x.a]+'. ')+x.e;}));document.getElementById(resultId).onclick=()=>{let qs=[...document.querySelectorAll('#'+id+' .q')],done=qs.filter(q=>q.dataset.done).length,correct=qs.filter(q=>q.dataset.done&&+q.querySelector('.opt.good').dataset.answer===data[+q.dataset.i].a).length;document.getElementById(resultId.replace('Score','Result')).textContent='النتيجة: '+correct+'/'+data.length+' · أجبت عن '+done+' أسئلة';}}
 wire('readingQs',reading,'readingScore');

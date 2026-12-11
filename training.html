@@ -44,10 +44,17 @@ const reading=[
 ];
 function renderSet(id,data,kind){document.getElementById(id).innerHTML=data.map((x,i)=>'<div class="q" data-kind="'+kind+'" data-i="'+i+'"><h3>'+(i+1)+'. '+(kind==='r'?x.t:x.q)+'</h3>'+(kind==='r'?'<p class="muted small">اقرأ النص ثم أجب:</p><h4 dir="ltr">'+x.q+'</h4>':'')+'<div class="opts">'+x.o.map((o,j)=>'<button class="opt" data-answer="'+j+'">'+String.fromCharCode(65+j)+'. '+o+'</button>').join('')+'</div><div class="fb"></div></div>').join('');}
 // تبويبات المهارات: إظهار القسم المختار وإخفاء الباقي
- document.querySelectorAll('.tab').forEach(tab=>tab.addEventListener('click',()=>{
-   document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t===tab));
-   document.querySelectorAll('.panel').forEach(panel=>panel.classList.toggle('active',panel.id===tab.dataset.tab));
- }));
+ document.querySelectorAll('.tab[data-tab]').forEach(tab=>{
+   tab.addEventListener('click',event=>{
+     event.preventDefault();
+     const target=document.getElementById(tab.getAttribute('data-tab'));
+     if(!target)return;
+     document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+     document.querySelectorAll('.panel').forEach(panel=>panel.classList.remove('active'));
+     tab.classList.add('active');
+     target.classList.add('active');
+   });
+ });
 renderSet('readingQs',reading,'r');
 function wire(id,data,resultId){document.querySelectorAll('#'+id+' .q').forEach(q=>q.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(q.dataset.done)return;q.dataset.done='1';let x=data[+q.dataset.i],a=+b.dataset.answer;q.querySelectorAll('.opt').forEach((o,j)=>{o.disabled=true;if(j===x.a)o.classList.add('good');else if(j===a)o.classList.add('bad')});q.querySelector('.fb').textContent=(a===x.a?'✓ صحيح. ':'✗ الإجابة الصحيحة: '+x.o[x.a]+'. ')+x.e;}));document.getElementById(resultId).onclick=()=>{let qs=[...document.querySelectorAll('#'+id+' .q')],done=qs.filter(q=>q.dataset.done).length,correct=qs.filter(q=>q.dataset.done&&+q.querySelector('.opt.good').dataset.answer===data[+q.dataset.i].a).length;document.getElementById(resultId.replace('Score','Result')).textContent='النتيجة: '+correct+'/'+data.length+' · أجبت عن '+done+' أسئلة';}}
 wire('readingQs',reading,'readingScore');
@@ -55,5 +62,5 @@ document.getElementById('wordCount').textContent='0 كلمة';document.getElemen
 const cards=[['Sich vorstellen','اسمك، عمرك، بلدك، سكنك، لغاتك'],['Familie','عدد أفراد الأسرة، الأسماء، المهن'],['Essen und Trinken','طعامك المفضل، ما تطلبه في المقهى'],['Freizeit','الهوايات، ماذا تفعل في عطلة نهاية الأسبوع'],['Einkaufen','السعر، اللون، المقاس، الكمية'],['Termine','اليوم، الساعة، تحديد موعد أو تغييره']];
 document.getElementById('speakingCards').innerHTML=cards.map((c,i)=>'<div class="card"><span class="pill">THEMA '+(i+1)+'</span><h3>'+c[0]+'</h3><p class="muted">'+c[1]+'</p><button class="btn secondary reveal">أظهر أسئلة مساعدة</button><p class="fb hidden" dir="ltr">Wie heißen Sie? · Woher kommen Sie? · Wo wohnen Sie? · Was machen Sie gern?</p></div>').join('');
 document.querySelectorAll('.reveal').forEach(b=>b.onclick=()=>b.nextElementSibling.classList.toggle('hidden'));
-document.getElementById('speakSample').onclick=()=>{stopAudio();const u=new SpeechSynthesisUtterance('Guten Tag. Ich heiße Omar. Ich komme aus Ägypten. Ich wohne in Kairo. Ich spreche Arabisch und ein bisschen Deutsch.');u.lang='de-DE';window.speechSynthesis.speak(u);};
+document.getElementById('speakSample').onclick=()=>{const u=new SpeechSynthesisUtterance('Guten Tag. Ich heiße Omar. Ich komme aus Ägypten. Ich wohne in Kairo. Ich spreche Arabisch und ein bisschen Deutsch.');u.lang='de-DE';window.speechSynthesis.speak(u);};
 </script></body></html>

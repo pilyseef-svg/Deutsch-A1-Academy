@@ -12,18 +12,38 @@
 <nav class="tabs"><button class="tab active" data-tab="lesen">Lesen · القراءة</button><button class="tab" data-tab="hoeren">Hören · الاستماع</button><button class="tab" data-tab="schreiben">Schreiben · الكتابة</button><button class="tab" data-tab="sprechen">Sprechen · المحادثة</button></nav>
 <section id="lesen" class="panel active"><div class="card"><h2>Lesen – فهم المقروء</h2><p class="muted">اقرأ الإعلان أو الرسالة ثم اختر الإجابة الصحيحة. لكل سؤال نقطة واحدة.</p><div id="readingQs"></div><div class="row"><button class="btn" id="readingScore">احسب نتيجتي</button><span class="score" id="readingResult"></span></div></div></section>
 <section id="hoeren" class="panel">
-<div class="card"><span class="pill">GOETHE-INSTITUT · OFFIZIELLE PRÜFUNGEN</span><h2>اختبارات Goethe الرسمية</h2><p class="muted">ثلاثة نماذج استماع كاملة بمقاطعها المتنوعة، وليست محادثة واحدة طويلة. افتح النموذج، شغّل الصوت، وحل ورقة الأسئلة الرسمية.</p><div class="grid">
-<div class="card"><h3>اختبار Goethe 1</h3><p class="muted">17:08 دقيقة · نموذج رسمي</p><a class="btn" href="https://www.goethe.de/ins/de/en/prf/gzsd1/ueb.html" target="_blank" rel="noopener">ابدأ الاختبار 1 ↗</a></div>
-<div class="card"><h3>اختبار Goethe 2</h3><p class="muted">18:59 دقيقة · نموذج رسمي</p><a class="btn" href="https://www.goethe.de/ins/de/en/prf/gzsd1/ueb.html" target="_blank" rel="noopener">ابدأ الاختبار 2 ↗</a></div>
-<div class="card"><h3>اختبار Goethe 3</h3><p class="muted">19:04 دقيقة · نموذج رسمي</p><a class="btn" href="https://www.goethe.de/ins/de/en/prf/gzsd1/ueb.html" target="_blank" rel="noopener">ابدأ الاختبار 3 ↗</a></div>
-<div class="card"><h3>Goethe تفاعلي</h3><p class="muted">تدريب رقمي رسمي مع إظهار صحة الإجابات.</p><a class="btn secondary" href="https://www.goethe.de/en/spr/prf/ueb/pa1.html" target="_blank" rel="noopener">افتح التدريب التفاعلي ↗</a></div>
-</div><p class="muted small">النماذج الثلاثة موجودة في صفحة Goethe الرسمية نفسها؛ اختر النموذج المطابق لرقمه هناك. مدة الصوت بحسب صفحة المعهد.</p></div>
-<div class="card"><span class="pill">ECHTE GESPRÄCHE · PODCASTS</span><h2>تدريب الحوارات والبودكاست</h2><p class="muted">استمع إلى متحدثين حقيقيين. هذه مصادر خارجية؛ مستوى بعض الحلقات قد يكون أعلى قليلًا من A1، لذلك ابدأ بالحلقات المعلّمة للمبتدئين.</p>
-<div class="q"><h3>1. Learn German with Lengura</h3><p class="muted">حوار بين متحدثين أصليين بمفردات A1–A2 ومواقف يومية. استمع هنا مباشرة داخل الأكاديمية:</p><div class="audio-embed"><iframe src="https://www.youtube-nocookie.com/embed/IPfPGLf4GOo" title="Learn German with Lengura - A1/A2 conversation" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><a class="small" href="https://www.youtube.com/watch?v=IPfPGLf4GOo" target="_blank" rel="noopener">فتح التسجيل على YouTube ↗</a></div>
-<div class="q"><h3>2. Deutsch Podcast – Sandra und Virpi</h3><p class="muted">بودكاست تقدمه مدرّستان ألمانيتان. توجد حلقات بمستويات مختلفة وبعضها مناسب للمبتدئين؛ اختر حلقات A1/A2 أولًا.</p><div class="row"><a class="btn" href="https://deutsch-podcast.com/" target="_blank" rel="noopener">الموقع الرسمي ↗</a><a class="btn secondary" href="https://podcasts.apple.com/eg/podcast/deutsch-podcast-deutsch-lernen/id1515008420?l=ar" target="_blank" rel="noopener">Apple Podcasts ↗</a></div></div>
-<div class="q"><h3>3. Daily Facts in Easy German</h3><p class="muted">حلقات بلغة ألمانية واضحة وبطيئة لمستوى A1–A2، يقدمها مضيفان حول موضوعات وقصص متنوعة؛ ليست كل حلقة حوارًا طبيعيًا متبادلًا.</p><a class="btn" href="https://podcasts.apple.com/us/podcast/daily-facts-in-easy-german/id6815201722" target="_blank" rel="noopener">استمع إلى البودكاست ↗</a></div>
-<p class="muted small">التسجيلات تُشغّل من منصاتها الأصلية احترامًا لحقوق أصحابها. لن نعرض نصوصها أو ننسخ الصوت إلى الأكاديمية. أسئلة الاختبارات الرسمية تُحل من أوراق Goethe؛ أما أسئلة كل حلقة بودكاست فسنضيفها بعد تحديد الحلقة ومراجعة محتواها، حتى تكون دقيقة وليست تخمينًا.</p>
-</div></section>
+<div class="card">
+  <span class="pill">GOETHE-ZERTIFIKAT A1 · ORIGINAL HÖREN</span>
+  <h2>اختبار الاستماع الأول · Start Deutsch 1</h2>
+  <p class="muted">اختبار Goethe رسمي كامل بصوت أصلي، والأسئلة هنا داخل الأكاديمية. استمع أولًا ثم أجب عن الأسئلة الخمسة عشر. لن تظهر لك الإجابات الصحيحة إلا بعد التصحيح.</p>
+  <div class="row"><span class="pill">15 سؤالًا</span><span class="pill">3 أجزاء</span><span class="pill">حوالي 17 دقيقة</span><span class="pill">MCQ + Richtig/Falsch</span></div>
+  <div class="card" style="background:#091729">
+    <h3>🎧 التسجيل الأصلي — Goethe-Institut</h3>
+    <p class="muted small">شغّل الصوت من هنا مباشرة داخل موقعك. التسجيل من المصدر الرسمي ولا يحوّلك إلى موقع آخر.</p>
+    <audio id="goetheAudio1" controls preload="metadata" style="width:100%">
+      <source src="https://goethemp4s.akamaized.net/resources/files/mp430/pruefungstraining_1_hoeren_a1_erwachsene.mp4" type="audio/mp4">
+      متصفحك لا يدعم تشغيل هذا التسجيل. يمكنك استخدام رابط المصدر الرسمي أسفل المشغل.
+    </audio>
+    <p class="small"><a href="https://www.goethe.de/ins/de/de/prf/gzsd1/ueb.html" target="_blank" rel="noopener">المصدر الرسمي للتسجيل ومواد الامتحان ↗</a></p>
+  </div>
+  <div class="row"><strong>Teil 1 · اختر الإجابة الصحيحة</strong><span class="muted small">الأسئلة 1–6</span></div>
+  <div id="listeningPart1"></div>
+  <div class="row"><strong>Teil 2 · Richtig oder Falsch?</strong><span class="muted small">الأسئلة 7–10</span></div>
+  <div id="listeningPart2"></div>
+  <div class="row"><strong>Teil 3 · اختر الإجابة الصحيحة</strong><span class="muted small">الأسئلة 11–15</span></div>
+  <div id="listeningPart3"></div>
+  <div class="row">
+    <button class="btn" id="gradeListening">صحّح الاختبار واحسب الدرجة</button>
+    <button class="btn secondary" id="resetListening">إعادة الاختبار</button>
+    <span class="score" id="listeningScore"></span>
+  </div>
+  <p class="muted small">الأسئلة مبنية على ورقة المرشّح الرسمية، ومفتاح الإجابة مأخوذ من مواد Goethe المنشورة. لا تعرض الأكاديمية نص المحادثات أثناء الاستماع.</p>
+</div>
+<div class="card">
+  <h3>اختبارات إضافية</h3>
+  <p class="muted">هنضيف نماذج Goethe الرسمية الأخرى بنفس النظام: صوت داخل الموقع، وأسئلة تفاعلية وتصحيح تلقائي. النموذج الحالي هو الاختبار الأول المكتمل داخل الأكاديمية.</p>
+</div>
+</section>
 <section id="schreiben" class="panel"><div class="card"><h2>Schreiben – الكتابة</h2><p>اكتب رسالة قصيرة من 20–30 كلمة بالألمانية وفق النقاط المطلوبة.</p><div class="prompt">Sie möchten am Samstag eine Freundin besuchen. Schreiben Sie eine E-Mail:<br>• Warum schreiben Sie?<br>• Wann kommen Sie?<br>• Fragen Sie nach der Adresse.</div><textarea id="writing" placeholder="Liebe Anna, ..."></textarea><div class="row"><button class="btn" id="writingCheck">اعرض نموذج إجابة ومعايير المراجعة</button><span id="wordCount" class="muted small">0 كلمة</span></div><div id="writingModel" class="fb hidden"><b>نموذج إجابة:</b><p dir="ltr">Liebe Anna,<br>ich möchte dich am Samstag besuchen. Ich komme um 15 Uhr. Kannst du mir bitte deine Adresse schicken?<br>Viele Grüße<br>Omar</p><b>راجع إجابتك:</b><ul><li>هل ذكرت سبب الرسالة؟</li><li>هل حددت وقت الزيارة؟</li><li>هل سألت عن العنوان؟</li><li>هل بدأت الرسالة وأنهيتها بتحية مناسبة؟</li><li>هل ترتيب الفعل صحيح والجمل واضحة؟</li></ul><span class="muted">هذا نموذج للمقارنة الذاتية وليس تصحيحًا آليًا دلاليًا.</span></div></div>
 <div class="card"><h3>مهمة إضافية: املأ البيانات</h3><div class="prompt">Sie melden sich für einen Deutschkurs an. Schreiben Sie: Name, Wohnort, Telefonnummer, Sprache.</div><div class="grid"><label>Vorname<input placeholder="Omar"></label><label>Wohnort<input placeholder="Kairo"></label><label>Telefonnummer<input placeholder="0123456789"></label><label>Muttersprache<input placeholder="Arabisch"></label></div></div></section>
 <section id="sprechen" class="panel"><div class="card"><h2>Sprechen – المحادثة</h2><p class="muted">تدرّب بصوت مرتفع. اضغط على البطاقة لإظهار نقاط تساعدك على تكوين إجابة.</p><div class="grid" id="speakingCards"></div></div><div class="card"><h3>تدريب نطق</h3><p dir="ltr">Guten Tag. Ich heiße Omar. Ich komme aus Ägypten. Ich wohne in Kairo. Ich spreche Arabisch und ein bisschen Deutsch.</p><button class="btn" id="speakSample">▶ استمع إلى المثال</button></div></section>
@@ -56,6 +76,61 @@ function renderSet(id,data,kind){document.getElementById(id).innerHTML=data.map(
    });
  });
 renderSet('readingQs',reading,'r');
+const listeningExam = [
+ {part:1,q:'Was kostet der Pullover?',o:['Dreißig Euro.','Neunzehn Euro fünfundneunzig Cent.','Fünfundneunzig Euro.'],a:1},
+ {part:1,q:'Wie spät ist es?',o:['15 Uhr.','Gleich 5 Uhr.','Halb 5 Uhr.'],a:1},
+ {part:1,q:'Was isst die Frau im Restaurant?',o:['Pommes.','Fisch.','Wurst.'],a:0},
+ {part:1,q:'In welche Klasse geht Frau Hegers Sohn?',o:['In die neunte Klasse.','In die dritte Klasse.','In die vierte Klasse.'],a:1},
+ {part:1,q:'Wie kommt die Frau in den 2. Stock?',o:['Mit dem Aufzug.','Auf der Treppe um die Ecke.','Mit der Rolltreppe.'],a:0},
+ {part:1,q:'Wohin fährt Herr Albers?',o:['In Urlaub ans Meer.','Zur Familie.','Zur Arbeit.'],a:1},
+ {part:2,q:'Die Kunden sollen die Weihnachtsfeier besuchen.',o:['Richtig','Falsch'],a:1},
+ {part:2,q:'Die Fahrgäste sollen sich im Restaurant treffen.',o:['Richtig','Falsch'],a:1},
+ {part:2,q:'Die Fahrgäste sollen im Zug bleiben.',o:['Richtig','Falsch'],a:0},
+ {part:2,q:'Der Herr soll sofort zum Schalter kommen.',o:['Richtig','Falsch'],a:0},
+ {part:3,q:'Die Telefonnummer ist:',o:['11833','11883','12833'],a:0},
+ {part:3,q:'Wo genau treffen sich die Männer?',o:['Am Zug.','Am Bahnhof.','An der Information.'],a:2},
+ {part:3,q:'Wie lange will der Mann noch warten?',o:['20 Minuten.','2 Minuten.','10 Minuten.'],a:2},
+ {part:3,q:'An welchem Tag will die Frau kommen?',o:['Am Montag.','Am Sonntag.','Am Samstag.'],a:1},
+ {part:3,q:'Was ist kaputt?',o:['Der Fernseher.','Der Computer.','Das Handy.'],a:1}
+];
+function renderListening(){
+ const targets={1:'listeningPart1',2:'listeningPart2',3:'listeningPart3'};
+ [1,2,3].forEach(part=>{
+  document.getElementById(targets[part]).innerHTML=listeningExam.map((q,i)=>({q,i})).filter(x=>x.q.part===part).map(({q,i})=>
+   '<div class="q listening-q" data-index="'+i+'"><h3>'+ (i+1)+'. '+q.q+'</h3><div class="opts">'+q.o.map((opt,j)=>'<button type="button" class="opt listening-opt" data-choice="'+j+'">'+(part===2?'':String.fromCharCode(65+j)+'. ')+opt+'</button>').join('')+'</div><div class="fb listening-feedback"></div></div>'
+  ).join('');
+ });
+ document.querySelectorAll('.listening-opt').forEach(btn=>btn.addEventListener('click',()=>{
+  const card=btn.closest('.listening-q');
+  if(card.dataset.graded==='1')return;
+  card.querySelectorAll('.listening-opt').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');card.dataset.answer=btn.dataset.choice;
+ }));
+ document.getElementById('listeningScore').textContent='';
+}
+document.getElementById('gradeListening').addEventListener('click',()=>{
+ let correct=0,answered=0;
+ document.querySelectorAll('.listening-q').forEach(card=>{
+  const index=Number(card.dataset.index),q=listeningExam[index],chosen=card.dataset.answer;
+  const feedback=card.querySelector('.listening-feedback');
+  card.dataset.graded='1';
+  card.querySelectorAll('.listening-opt').forEach((b,j)=>{
+   b.disabled=true;
+   if(j===q.a)b.classList.add('good');
+   if(chosen!==undefined&&j===Number(chosen)&&j!==q.a)b.classList.add('bad');
+  });
+  if(chosen!==undefined){answered++;if(Number(chosen)===q.a)correct++;}
+  feedback.textContent=chosen===undefined?'لم تتم الإجابة. الإجابة الصحيحة: '+q.o[q.a]:(Number(chosen)===q.a?'✓ إجابة صحيحة':'✗ الإجابة الصحيحة: '+q.o[q.a]);
+ });
+ document.getElementById('listeningScore').textContent='النتيجة: '+correct+'/15 · تمت الإجابة عن '+answered+' من 15';
+});
+document.getElementById('resetListening').addEventListener('click',()=>{
+ renderListening();
+ document.getElementById('goetheAudio1').pause();
+ document.getElementById('goetheAudio1').currentTime=0;
+});
+renderListening();
+
 function wire(id,data,resultId){document.querySelectorAll('#'+id+' .q').forEach(q=>q.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(q.dataset.done)return;q.dataset.done='1';let x=data[+q.dataset.i],a=+b.dataset.answer;q.querySelectorAll('.opt').forEach((o,j)=>{o.disabled=true;if(j===x.a)o.classList.add('good');else if(j===a)o.classList.add('bad')});q.querySelector('.fb').textContent=(a===x.a?'✓ صحيح. ':'✗ الإجابة الصحيحة: '+x.o[x.a]+'. ')+x.e;}));document.getElementById(resultId).onclick=()=>{let qs=[...document.querySelectorAll('#'+id+' .q')],done=qs.filter(q=>q.dataset.done).length,correct=qs.filter(q=>q.dataset.done&&+q.querySelector('.opt.good').dataset.answer===data[+q.dataset.i].a).length;document.getElementById(resultId.replace('Score','Result')).textContent='النتيجة: '+correct+'/'+data.length+' · أجبت عن '+done+' أسئلة';}}
 wire('readingQs',reading,'readingScore');
 document.getElementById('wordCount').textContent='0 كلمة';document.getElementById('writing').oninput=e=>document.getElementById('wordCount').textContent=(e.target.value.trim()?e.target.value.trim().split(/\s+/).length:0)+' كلمة';document.getElementById('writingCheck').onclick=()=>document.getElementById('writingModel').classList.toggle('hidden');

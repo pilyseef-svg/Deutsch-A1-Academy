@@ -77,21 +77,21 @@ function renderSet(id,data,kind){document.getElementById(id).innerHTML=data.map(
  });
 renderSet('readingQs',reading,'r');
 const listeningExam = [
- {part:1,q:'Was kostet der Pullover?',o:['Dreißig Euro.','Neunzehn Euro fünfundneunzig Cent.','Fünfundneunzig Euro.'],a:1},
- {part:1,q:'Wie spät ist es?',o:['15 Uhr.','Gleich 5 Uhr.','Halb 5 Uhr.'],a:1},
- {part:1,q:'Was isst die Frau im Restaurant?',o:['Pommes.','Fisch.','Wurst.'],a:0},
- {part:1,q:'In welche Klasse geht Frau Hegers Sohn?',o:['In die neunte Klasse.','In die dritte Klasse.','In die vierte Klasse.'],a:1},
- {part:1,q:'Wie kommt die Frau in den 2. Stock?',o:['Mit dem Aufzug.','Auf der Treppe um die Ecke.','Mit der Rolltreppe.'],a:0},
- {part:1,q:'Wohin fährt Herr Albers?',o:['In Urlaub ans Meer.','Zur Familie.','Zur Arbeit.'],a:1},
- {part:2,q:'Die Kunden sollen die Weihnachtsfeier besuchen.',o:['Richtig','Falsch'],a:1},
- {part:2,q:'Die Fahrgäste sollen sich im Restaurant treffen.',o:['Richtig','Falsch'],a:1},
+ {part:1,q:'Wo findet man Kinderkleidung im Kaufhaus?',o:['Im ersten Stock.','Im zweiten Stock.','Im vierten Stock.'],a:1},
+ {part:1,q:'Was wählt die Kundin im Restaurant?',o:['Hähnchen.','Fisch.','Salat.'],a:2},
+ {part:1,q:'Wann schließt das Museum am Mittwochnachmittag?',o:['Um 15 Uhr.','Um 18 Uhr.','Um 22 Uhr.'],a:0},
+ {part:1,q:'Welchen Sport soll Tim laut seinem Arzt machen?',o:['Rad fahren.','Fußball spielen.','Laufen.'],a:0},
+ {part:1,q:'Wo verbringt Familie Bauer ihren Urlaub?',o:['Am Meer.','Bei Verwandten.','Zu Hause.'],a:1},
+ {part:1,q:'Wie lange dauert der Flug nach München?',o:['30 Minuten.','45 Minuten.','50 Minuten.'],a:2},
  {part:2,q:'Die Fahrgäste sollen im Zug bleiben.',o:['Richtig','Falsch'],a:0},
- {part:2,q:'Der Herr soll sofort zum Schalter kommen.',o:['Richtig','Falsch'],a:0},
- {part:3,q:'Die Telefonnummer ist:',o:['11833','11883','12833'],a:0},
- {part:3,q:'Wo genau treffen sich die Männer?',o:['Am Zug.','Am Bahnhof.','An der Information.'],a:2},
- {part:3,q:'Wie lange will der Mann noch warten?',o:['20 Minuten.','2 Minuten.','10 Minuten.'],a:2},
- {part:3,q:'An welchem Tag will die Frau kommen?',o:['Am Montag.','Am Sonntag.','Am Samstag.'],a:1},
- {part:3,q:'Was ist kaputt?',o:['Der Fernseher.','Der Computer.','Das Handy.'],a:1}
+ {part:2,q:'Die Passagiere nach Rom sollen Ausgang A7 benutzen.',o:['Richtig','Falsch'],a:1},
+ {part:2,q:'Der Bus fährt um 14 Uhr weiter.',o:['Richtig','Falsch'],a:0},
+ {part:2,q:'Der Vater von Mario soll zur Information im ersten Stock kommen.',o:['Richtig','Falsch'],a:0},
+ {part:3,q:'Wann soll Frau Krause zurückrufen?',o:['Vor 13 Uhr.','Zwischen 13 und 18 Uhr.','Zwischen 18 und 19 Uhr.'],a:1},
+ {part:3,q:'Was möchte Nina heute Abend machen?',o:['Einen Film sehen.','Lernen.','Zu Hause bleiben.'],a:0},
+ {part:3,q:'Was soll Sarah zum Kurs mitbringen?',o:['Ein Deutschbuch.','Ein Wörterbuch.','Eine CD.'],a:1},
+ {part:3,q:'Wo treffen sich die Frauen mit Sabine?',o:['Beim Konzert.','Im Café.','In der Disco.'],a:2},
+ {part:3,q:'Um wie viel Uhr möchten sich Herr Heinze und Frau Solms treffen?',o:['Um 12 Uhr.','Um 13 Uhr.','Um 18 Uhr.'],a:1}
 ];
 function renderListening(){
  const targets={1:'listeningPart1',2:'listeningPart2',3:'listeningPart3'};

@@ -13,37 +13,26 @@
 <section id="lesen" class="panel active"><div class="card"><h2>Lesen – فهم المقروء</h2><p class="muted">اقرأ الإعلان أو الرسالة ثم اختر الإجابة الصحيحة. لكل سؤال نقطة واحدة.</p><div id="readingQs"></div><div class="row"><button class="btn" id="readingScore">احسب نتيجتي</button><span class="score" id="readingResult"></span></div></div></section>
 <section id="hoeren" class="panel">
 <div class="card">
-  <span class="pill">GOETHE-ZERTIFIKAT A1 · ORIGINAL HÖREN</span>
-  <h2>اختبار الاستماع الأول · Start Deutsch 1</h2>
-  <p class="muted">اختبار Goethe رسمي كامل بصوت أصلي، والأسئلة هنا داخل الأكاديمية. استمع أولًا ثم أجب عن الأسئلة الخمسة عشر. لن تظهر لك الإجابات الصحيحة إلا بعد التصحيح.</p>
-  <div class="row"><span class="pill">15 سؤالًا</span><span class="pill">3 أجزاء</span><span class="pill">حوالي 17 دقيقة</span><span class="pill">MCQ + Richtig/Falsch</span></div>
-  <div class="card" style="background:#091729">
-    <h3>🎧 التسجيل الأصلي — Goethe-Institut</h3>
-    <p class="muted small">شغّل الصوت من هنا مباشرة داخل موقعك. التسجيل من المصدر الرسمي ولا يحوّلك إلى موقع آخر.</p>
-    <audio id="goetheAudio1" controls preload="metadata" style="width:100%">
-      <source src="https://goethemp4s.akamaized.net/resources/files/mp430/pruefungstraining_1_hoeren_a1_erwachsene.mp4" type="audio/mp4">
-      متصفحك لا يدعم تشغيل هذا التسجيل. يمكنك استخدام رابط المصدر الرسمي أسفل المشغل.
-    </audio>
-    <p class="small"><a href="https://www.goethe.de/ins/de/de/prf/gzsd1/ueb.html" target="_blank" rel="noopener">المصدر الرسمي للتسجيل ومواد الامتحان ↗</a></p>
-  </div>
-  <div class="row"><strong>Teil 1 · اختر الإجابة الصحيحة</strong><span class="muted small">الأسئلة 1–6</span></div>
-  <div id="listeningPart1"></div>
-  <div class="row"><strong>Teil 2 · Richtig oder Falsch?</strong><span class="muted small">الأسئلة 7–10</span></div>
-  <div id="listeningPart2"></div>
-  <div class="row"><strong>Teil 3 · اختر الإجابة الصحيحة</strong><span class="muted small">الأسئلة 11–15</span></div>
-  <div id="listeningPart3"></div>
-  <div class="row">
-    <button class="btn" id="gradeListening">صحّح الاختبار واحسب الدرجة</button>
-    <button class="btn secondary" id="resetListening">إعادة الاختبار</button>
-    <span class="score" id="listeningScore"></span>
-  </div>
-  <p class="muted small">الأسئلة مبنية على ورقة المرشّح الرسمية، ومفتاح الإجابة مأخوذ من مواد Goethe المنشورة. لا تعرض الأكاديمية نص المحادثات أثناء الاستماع.</p>
+<span class="pill">GOETHE-ZERTIFIKAT A1 · HÖRVERSTEHEN</span>
+<h2>مكتبة الاستماع — Goethe A1</h2>
+<p class="muted">اختار نموذجًا من الثلاثة. كل نموذج له تسجيله الأصلي وأسئلته الخاصة. شغّل الصوت من هنا، ثم حلّ الأسئلة وصحّح إجاباتك تلقائيًا.</p>
+<div class="grid listening-exam-picker">
+<button type="button" class="btn listening-exam-choice active" data-exam="0">النموذج الأساسي<br><small>17:08 دقيقة · 15 سؤالًا</small></button>
+<button type="button" class="btn secondary listening-exam-choice" data-exam="1">Übungssatz 01<br><small>18:59 دقيقة · 15 سؤالًا</small></button>
+<button type="button" class="btn secondary listening-exam-choice" data-exam="2">Übungssatz 02<br><small>19:04 دقيقة · 15 سؤالًا</small></button>
 </div>
-<div class="card">
-  <h3>اختبارات إضافية</h3>
-  <p class="muted">هنضيف نماذج Goethe الرسمية الأخرى بنفس النظام: صوت داخل الموقع، وأسئلة تفاعلية وتصحيح تلقائي. النموذج الحالي هو الاختبار الأول المكتمل داخل الأكاديمية.</p>
+<div class="card" style="background:#091729">
+<div class="row"><h3 id="listeningTitle">🎧 Goethe A1 — Modellsatz</h3><span class="pill" id="listeningDuration">17:08</span></div>
+<p class="muted small">تسجيل ألماني أصلي من Goethe-Institut. المشغّل داخل موقع الأكاديمية.</p>
+<audio id="goetheAudio1" controls preload="metadata" style="width:100%"><source src="https://goethemp4s.akamaized.net/resources/files/mp477/pruefungstraining_1_hoeren_a1_erwachsene-v2.mp4" type="audio/mp4">متصفحك لا يدعم تشغيل هذا التسجيل.</audio>
+<p class="small"><a href="https://www.goethe.de/ins/de/en/prf/gzsd1/ueb.html" target="_blank" rel="noopener">صفحة مواد Goethe الرسمية ↗</a></p>
 </div>
-</section>
+<div class="row"><strong>Teil 1 · اختر الإجابة الصحيحة</strong><span class="muted small">1–6</span></div><div id="listeningPart1"></div>
+<div class="row"><strong>Teil 2 · Richtig oder Falsch?</strong><span class="muted small">7–10</span></div><div id="listeningPart2"></div>
+<div class="row"><strong>Teil 3 · اختر الإجابة الصحيحة</strong><span class="muted small">11–15</span></div><div id="listeningPart3"></div>
+<div class="row"><button class="btn" id="gradeListening" type="button">صحّح الاختبار واحسب الدرجة</button><button class="btn secondary" id="resetListening" type="button">إعادة الاختبار</button><span class="score" id="listeningScore"></span></div>
+<p class="muted small">كل نموذج مستقل: عند اختيار تسجيل آخر تتغير الأسئلة معه، ولا تختلط الإجابات بين الاختبارات.</p>
+</div></section>
 <section id="schreiben" class="panel"><div class="card"><h2>Schreiben – الكتابة</h2><p>اكتب رسالة قصيرة من 20–30 كلمة بالألمانية وفق النقاط المطلوبة.</p><div class="prompt">Sie möchten am Samstag eine Freundin besuchen. Schreiben Sie eine E-Mail:<br>• Warum schreiben Sie?<br>• Wann kommen Sie?<br>• Fragen Sie nach der Adresse.</div><textarea id="writing" placeholder="Liebe Anna, ..."></textarea><div class="row"><button class="btn" id="writingCheck">اعرض نموذج إجابة ومعايير المراجعة</button><span id="wordCount" class="muted small">0 كلمة</span></div><div id="writingModel" class="fb hidden"><b>نموذج إجابة:</b><p dir="ltr">Liebe Anna,<br>ich möchte dich am Samstag besuchen. Ich komme um 15 Uhr. Kannst du mir bitte deine Adresse schicken?<br>Viele Grüße<br>Omar</p><b>راجع إجابتك:</b><ul><li>هل ذكرت سبب الرسالة؟</li><li>هل حددت وقت الزيارة؟</li><li>هل سألت عن العنوان؟</li><li>هل بدأت الرسالة وأنهيتها بتحية مناسبة؟</li><li>هل ترتيب الفعل صحيح والجمل واضحة؟</li></ul><span class="muted">هذا نموذج للمقارنة الذاتية وليس تصحيحًا آليًا دلاليًا.</span></div></div>
 <div class="card"><h3>مهمة إضافية: املأ البيانات</h3><div class="prompt">Sie melden sich für einen Deutschkurs an. Schreiben Sie: Name, Wohnort, Telefonnummer, Sprache.</div><div class="grid"><label>Vorname<input placeholder="Omar"></label><label>Wohnort<input placeholder="Kairo"></label><label>Telefonnummer<input placeholder="0123456789"></label><label>Muttersprache<input placeholder="Arabisch"></label></div></div></section>
 <section id="sprechen" class="panel"><div class="card"><h2>Sprechen – المحادثة</h2><p class="muted">تدرّب بصوت مرتفع. اضغط على البطاقة لإظهار نقاط تساعدك على تكوين إجابة.</p><div class="grid" id="speakingCards"></div></div><div class="card"><h3>تدريب نطق</h3><p dir="ltr">Guten Tag. Ich heiße Omar. Ich komme aus Ägypten. Ich wohne in Kairo. Ich spreche Arabisch und ein bisschen Deutsch.</p><button class="btn" id="speakSample">▶ استمع إلى المثال</button></div></section>
@@ -76,59 +65,44 @@ function renderSet(id,data,kind){document.getElementById(id).innerHTML=data.map(
    });
  });
 renderSet('readingQs',reading,'r');
-const listeningExam = [
- {part:1,q:'Wo findet man Kinderkleidung im Kaufhaus?',o:['Im ersten Stock.','Im zweiten Stock.','Im vierten Stock.'],a:1},
- {part:1,q:'Was wählt die Kundin im Restaurant?',o:['Hähnchen.','Fisch.','Salat.'],a:2},
- {part:1,q:'Wann schließt das Museum am Mittwochnachmittag?',o:['Um 15 Uhr.','Um 18 Uhr.','Um 22 Uhr.'],a:0},
- {part:1,q:'Welchen Sport soll Tim laut seinem Arzt machen?',o:['Rad fahren.','Fußball spielen.','Laufen.'],a:0},
- {part:1,q:'Wo verbringt Familie Bauer ihren Urlaub?',o:['Am Meer.','Bei Verwandten.','Zu Hause.'],a:1},
- {part:1,q:'Wie lange dauert der Flug nach München?',o:['30 Minuten.','45 Minuten.','50 Minuten.'],a:2},
- {part:2,q:'Die Fahrgäste sollen im Zug bleiben.',o:['Richtig','Falsch'],a:0},
- {part:2,q:'Die Passagiere nach Rom sollen Ausgang A7 benutzen.',o:['Richtig','Falsch'],a:1},
- {part:2,q:'Der Bus fährt um 14 Uhr weiter.',o:['Richtig','Falsch'],a:0},
- {part:2,q:'Der Vater von Mario soll zur Information im ersten Stock kommen.',o:['Richtig','Falsch'],a:0},
- {part:3,q:'Wann soll Frau Krause zurückrufen?',o:['Vor 13 Uhr.','Zwischen 13 und 18 Uhr.','Zwischen 18 und 19 Uhr.'],a:1},
- {part:3,q:'Was möchte Nina heute Abend machen?',o:['Einen Film sehen.','Lernen.','Zu Hause bleiben.'],a:0},
- {part:3,q:'Was soll Sarah zum Kurs mitbringen?',o:['Ein Deutschbuch.','Ein Wörterbuch.','Eine CD.'],a:1},
- {part:3,q:'Wo treffen sich die Frauen mit Sabine?',o:['Beim Konzert.','Im Café.','In der Disco.'],a:2},
- {part:3,q:'Um wie viel Uhr möchten sich Herr Heinze und Frau Solms treffen?',o:['Um 12 Uhr.','Um 13 Uhr.','Um 18 Uhr.'],a:1}
+const listeningExams=[
+{title:'Goethe A1 — Modellsatz',duration:'17:08',audio:'https://goethemp4s.akamaized.net/resources/files/mp477/pruefungstraining_1_hoeren_a1_erwachsene-v2.mp4',questions:[
+[1,'Was kostet der Pullover?',['Dreißig Euro.','Neunzehn Euro fünfundneunzig Cent.','Fünfundneunzig Euro.'],1],[1,'Wie spät ist es?',['15 Uhr.','Gleich 5 Uhr.','Halb 5 Uhr.'],1],[1,'Was isst die Frau im Restaurant?',['Pommes.','Fisch.','Wurst.'],0],[1,'In welche Klasse geht Frau Hegers Sohn?',['In die neunte Klasse.','In die dritte Klasse.','In die vierte Klasse.'],1],[1,'Wie kommt die Frau in den 2. Stock?',['Mit dem Aufzug.','Auf der Treppe um die Ecke.','Mit der Rolltreppe.'],0],[1,'Wohin fährt Herr Albers?',['In Urlaub ans Meer.','Zur Familie.','Zur Arbeit.'],1],
+[2,'Die Kunden sollen die Weihnachtsfeier besuchen.',['Richtig','Falsch'],1],[2,'Die Fahrgäste sollen sich im Restaurant treffen.',['Richtig','Falsch'],1],[2,'Die Fahrgäste sollen im Zug bleiben.',['Richtig','Falsch'],0],[2,'Der Herr soll sofort zum Schalter kommen.',['Richtig','Falsch'],1],
+[3,'Die Telefonnummer ist:',['11833','11883','12833'],0],[3,'Wo genau treffen sich die Männer?',['Am Zug.','Am Bahnhof.','An der Information.'],2],[3,'Wie lange will der Mann noch warten?',['20 Minuten.','2 Minuten.','10 Minuten.'],2],[3,'An welchem Tag will die Frau kommen?',['Am Montag.','Am Sonntag.','Am Samstag.'],1],[3,'Was ist kaputt?',['Der Fernseher.','Der Computer.','Das Handy.'],1]
+]},
+{title:'Goethe A1 — Übungssatz 01',duration:'18:59',audio:'https://goethemp4s.akamaized.net/resources/files/mp475/pruefungstraining_2_hoeren_a1_erwachsene-v2.mp4',questions:[
+[1,'Wo gibt es Kleidung für Kinder?',['Im 1. Stock.','Im 2. Stock.','Im 4. Stock.'],1],[1,'Was bestellt die Dame?',['Hähnchen.','Fisch.','Salat.'],2],[1,'Wie lange hat das Museum am Mittwoch geöffnet?',['Bis 15 Uhr.','Bis 18 Uhr.','Bis 22 Uhr.'],0],[1,'Welchen Sport empfiehlt der Arzt?',['Fahrrad fahren.','Fußball.','Laufen.'],0],[1,'Wo macht Familie Bauer Urlaub?',['Am Meer.','Bei Verwandten.','Zu Hause.'],1],[1,'Wie lange dauert der Flug nach München?',['30 Minuten.','45 Minuten.','50 Minuten.'],2],
+[2,'Die Fahrgäste sollen im Zug bleiben.',['Richtig','Falsch'],0],[2,'Fluggäste nach Rom sollen zu Ausgang A7 kommen.',['Richtig','Falsch'],1],[2,'Die Urlauber sollen um vier Uhr am Bus sein.',['Richtig','Falsch'],1],[2,'Der Vater von Mario soll sofort zur Information gehen.',['Richtig','Falsch'],0],
+[3,'Wann soll Frau Krause anrufen?',['Vor 13 Uhr.','Zwischen 13 und 18 Uhr.','Zwischen 18 und 19 Uhr.'],1],[3,'Was möchte Nina heute Abend machen?',['Einen Film sehen.','Lernen.','Zu Hause bleiben.'],0],[3,'Was soll Sarah mitbringen?',['Ein Deutschbuch.','Ein Wörterbuch.','Eine CD.'],1],[3,'Wo wollen sich die Frauen mit Sabine treffen?',['Beim Konzert.','Im Café.','In der Disco.'],2],[3,'Wann will Herr Heinze Frau Solms treffen?',['Um 12 Uhr.','Um 13 Uhr.','Um 18 Uhr.'],1]
+]},
+{title:'Goethe A1 — Übungssatz 02',duration:'19:04',audio:'https://goethemp4s.akamaized.net/resources/files/mp473/pruefungstraining_3_hoeren_a1_erwachsene.mp4',questions:[
+[1,'Wo wollen die Freundinnen die Party machen?',['Im Garten.','Im Haus.','Am See.'],0],[1,'Wann wollen sie sich treffen?',['Um 19.30 Uhr.','Um 20.30 Uhr.','Um 21.00 Uhr.'],1],[1,'Wo stehen Taxis?',['An der Ecke rechts.','Die Straße geradeaus.','Geradeaus und links.'],2],[1,'Wie lange dauern die Sommerkurse?',['Zwei Wochen.','Drei Wochen.','Vier Wochen.'],0],[1,'Was soll Johanna mitbringen?',['Salat.','Saft.','Karten.'],2],[1,'Wann ist Frau Horn aus dem Urlaub zurück?',['Am Mittwoch.','Am Freitag.','Am Montag.'],2],
+[2,'Die Fahrgäste sollen den Bus nehmen.',['Richtig','Falsch'],0],[2,'Die Kunden sollen in den zweiten Stock kommen.',['Richtig','Falsch'],1],[2,'Die Leute sollen zu Hause bleiben.',['Richtig','Falsch'],0],[2,'Fahrgäste nach Innsbruck sollen mit dem ICE 346 fahren.',['Richtig','Falsch'],0],
+[3,'Wann will Greta das Formular holen?',['Heute Abend.','Morgen.','Montagmorgen.'],2],[3,'Wo möchte Heinz Siggi treffen?',['Am Bahnhof.','Im italienischen Restaurant.','Im Restaurant „Zwiebel“.'],0],[3,'Wann möchte Eva Schmitz am Mittwoch kommen?',['Um 10.00 Uhr.','Um 11.00 Uhr.','Um 12.00 Uhr.'],0],[3,'Was soll man sagen?',['Die Adresse.','Die E-Mail-Adresse.','Die Telefonnummer.'],2],[3,'Wie kommt Herr Müller ins Büro?',['Mit dem Fahrrad.','Mit der Straßenbahn.','Mit dem Auto.'],0]
+]}
 ];
+let currentListeningExam=0;
 function renderListening(){
- const targets={1:'listeningPart1',2:'listeningPart2',3:'listeningPart3'};
+ const exam=listeningExams[currentListeningExam],audio=document.getElementById('goetheAudio1'),source=audio.querySelector('source');
+ document.getElementById('listeningTitle').textContent='🎧 '+exam.title;
+ document.getElementById('listeningDuration').textContent=exam.duration;
+ if(source.getAttribute('src')!==exam.audio){audio.pause();source.setAttribute('src',exam.audio);audio.load();}
+ document.querySelectorAll('.listening-exam-choice').forEach((btn,i)=>{btn.classList.toggle('active',i===currentListeningExam);btn.classList.toggle('secondary',i!==currentListeningExam);});
+ const ids={1:'listeningPart1',2:'listeningPart2',3:'listeningPart3'};
  [1,2,3].forEach(part=>{
-  document.getElementById(targets[part]).innerHTML=listeningExam.map((q,i)=>({q,i})).filter(x=>x.q.part===part).map(({q,i})=>
-   '<div class="q listening-q" data-index="'+i+'"><h3>'+ (i+1)+'. '+q.q+'</h3><div class="opts">'+q.o.map((opt,j)=>'<button type="button" class="opt listening-opt" data-choice="'+j+'">'+(part===2?'':String.fromCharCode(65+j)+'. ')+opt+'</button>').join('')+'</div><div class="fb listening-feedback"></div></div>'
-  ).join('');
+  document.getElementById(ids[part]).innerHTML=exam.questions.map((q,i)=>({q,i})).filter(x=>x.q[0]===part).map(({q,i})=>'<div class="q listening-q" data-index="'+i+'"><h3>'+(i+1)+'. '+q[1]+'</h3><div class="opts">'+q[2].map((v,j)=>'<button type="button" class="opt listening-opt" data-choice="'+j+'">'+(part===2?'':String.fromCharCode(65+j)+'. ')+v+'</button>').join('')+'</div><div class="fb listening-feedback"></div></div>').join('');
  });
- document.querySelectorAll('.listening-opt').forEach(btn=>btn.addEventListener('click',()=>{
-  const card=btn.closest('.listening-q');
-  if(card.dataset.graded==='1')return;
-  card.querySelectorAll('.listening-opt').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');card.dataset.answer=btn.dataset.choice;
- }));
+ document.querySelectorAll('.listening-opt').forEach(btn=>btn.addEventListener('click',()=>{const card=btn.closest('.listening-q');if(card.dataset.graded==='1')return;card.querySelectorAll('.listening-opt').forEach(x=>x.classList.remove('active'));btn.classList.add('active');card.dataset.answer=btn.dataset.choice;}));
  document.getElementById('listeningScore').textContent='';
 }
+document.querySelectorAll('.listening-exam-choice').forEach(btn=>btn.addEventListener('click',()=>{currentListeningExam=Number(btn.dataset.exam);renderListening();}));
 document.getElementById('gradeListening').addEventListener('click',()=>{
- let correct=0,answered=0;
- document.querySelectorAll('.listening-q').forEach(card=>{
-  const index=Number(card.dataset.index),q=listeningExam[index],chosen=card.dataset.answer;
-  const feedback=card.querySelector('.listening-feedback');
-  card.dataset.graded='1';
-  card.querySelectorAll('.listening-opt').forEach((b,j)=>{
-   b.disabled=true;
-   if(j===q.a)b.classList.add('good');
-   if(chosen!==undefined&&j===Number(chosen)&&j!==q.a)b.classList.add('bad');
-  });
-  if(chosen!==undefined){answered++;if(Number(chosen)===q.a)correct++;}
-  feedback.textContent=chosen===undefined?'لم تتم الإجابة. الإجابة الصحيحة: '+q.o[q.a]:(Number(chosen)===q.a?'✓ إجابة صحيحة':'✗ الإجابة الصحيحة: '+q.o[q.a]);
- });
+ const qs=listeningExams[currentListeningExam].questions;let correct=0,answered=0;
+ document.querySelectorAll('.listening-q').forEach(card=>{const q=qs[Number(card.dataset.index)],chosen=card.dataset.answer;card.dataset.graded='1';card.querySelectorAll('.listening-opt').forEach((btn,j)=>{btn.disabled=true;if(j===q[3])btn.classList.add('good');if(chosen!==undefined&&j===Number(chosen)&&j!==q[3])btn.classList.add('bad');});if(chosen!==undefined){answered++;if(Number(chosen)===q[3])correct++;}card.querySelector('.listening-feedback').textContent=chosen===undefined?'لم تتم الإجابة. الإجابة الصحيحة: '+q[2][q[3]]:(Number(chosen)===q[3]?'✓ إجابة صحيحة':'✗ الإجابة الصحيحة: '+q[2][q[3]]);});
  document.getElementById('listeningScore').textContent='النتيجة: '+correct+'/15 · تمت الإجابة عن '+answered+' من 15';
 });
-document.getElementById('resetListening').addEventListener('click',()=>{
- renderListening();
- document.getElementById('goetheAudio1').pause();
- document.getElementById('goetheAudio1').currentTime=0;
-});
+document.getElementById('resetListening').addEventListener('click',()=>{renderListening();const audio=document.getElementById('goetheAudio1');audio.pause();audio.currentTime=0;});
 renderListening();
 
 function wire(id,data,resultId){document.querySelectorAll('#'+id+' .q').forEach(q=>q.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(q.dataset.done)return;q.dataset.done='1';let x=data[+q.dataset.i],a=+b.dataset.answer;q.querySelectorAll('.opt').forEach((o,j)=>{o.disabled=true;if(j===x.a)o.classList.add('good');else if(j===a)o.classList.add('bad')});q.querySelector('.fb').textContent=(a===x.a?'✓ صحيح. ':'✗ الإجابة الصحيحة: '+x.o[x.a]+'. ')+x.e;}));document.getElementById(resultId).onclick=()=>{let qs=[...document.querySelectorAll('#'+id+' .q')],done=qs.filter(q=>q.dataset.done).length,correct=qs.filter(q=>q.dataset.done&&+q.querySelector('.opt.good').dataset.answer===data[+q.dataset.i].a).length;document.getElementById(resultId.replace('Score','Result')).textContent='النتيجة: '+correct+'/'+data.length+' · أجبت عن '+done+' أسئلة';}}
